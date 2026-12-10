@@ -8,13 +8,13 @@
   <meta name="theme-color" content="#000000">
   <meta property="og:title" content="Flippy - The PDF &amp; EPUB Reader That Doesn't Suck">
   <meta property="og:description" content="Pages that flip like a real book, read aloud in natural voices, and AI that explains the part that lost you. New in 5.4: Notes, bookmarks and a new player.">
-  <meta property="og:image" content="https://flippypdf.github.io/flippy/assets/v4/og.jpg">
+  <meta property="og:image" content="https://flippypdf.github.io/flippy/assets/v6/og.jpg">
   <meta property="og:url" content="https://flippypdf.github.io/flippy/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Flippy - The PDF &amp; EPUB Reader That Doesn't Suck">
   <meta name="twitter:description" content="Reading PDFs on your phone is awful. Flippy fixes it. Pages that flip like a real book, read aloud in natural voices.">
-  <meta name="twitter:image" content="https://flippypdf.github.io/flippy/assets/v4/og.jpg">
+  <meta name="twitter:image" content="https://flippypdf.github.io/flippy/assets/v6/og.jpg">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
@@ -87,6 +87,8 @@
     .hero .stores { margin-top: 28px; }
     .hero .stage { margin-top: 48px; }
     .hero .cap { margin-top: 22px; font-size: 15px; }
+    .hero-photo { margin: 44px auto 0; max-width: 1040px; border-radius: 20px; overflow: hidden; border: 1px solid rgba(255, 255, 255, .12); box-shadow: 0 30px 80px rgba(0, 0, 0, .7); }
+    .hero-photo img { display: block; width: 100%; height: auto; }
 
     /* New in 5.3: two halves. The phone stays put on the left and changes screen as the steps scroll by on the right. */
     .tour { border-top: 1px solid var(--rule); padding-top: 80px; }
@@ -153,13 +155,7 @@
     <h1>Reading PDFs on your phone is awful. I&nbsp;fixed&nbsp;it.</h1>
     <p class="sub">Flippy is a PDF and EPUB reader that <b>flips</b> like a real book, <b>reads to you</b>, and <b>explains</b> the parts you don't get.</p>
     <div class="stores" data-stores data-no-mac></div>
-    <div class="stage glow only-wide"><div class="tablet"><div class="screen">
-      <video loop muted playsinline preload="none" poster="assets/v4/flip-ipad.jpg" data-src="assets/v4/flip-ipad.mp4" aria-label="Alice in Wonderland as a two-page spread on an iPad in Flippy, the pages turning like paper"></video>
-    </div></div></div>
-    <div class="stage glow only-narrow"><div class="phone"><div class="screen">
-      <video loop muted playsinline preload="none" poster="assets/v4/flip-phone.jpg" data-src="assets/v4/flip-phone.mp4" aria-label="A page of Alice in Wonderland curling over in Flippy on a phone"></video>
-      <div class="island"></div>
-    </div></div></div>
+    <figure class="hero-photo"><picture><source media="(max-width: 700px)" srcset="assets/v6/hero-desk-m.jpg" width="1000" height="750"><img src="assets/v6/hero-desk.jpg" width="2000" height="1125" fetchpriority="high" alt="An iPad on a wooden desk at night under a brass lamp, showing Pride and Prejudice as a two-page spread in Flippy, a cup of tea beside it"></picture></figure>
     <p class="cap">Textbooks, court docs, scanned handouts, that 400-page manual you've been avoiding 📖</p>
   </div></header>
 
@@ -168,7 +164,7 @@
       <div class="intro"><div class="label">New in Flippy 5.4</div><h2 class="h2">Notes, bookmarks and a new player</h2><p class="avail">Live on <b>Android</b> and the <b>web</b>. iPhone, iPad and Mac are in Apple's review.</p></div>
       <div class="halves">
         <div class="sticky" aria-hidden="true"><div class="stage glow"><div class="phone" style="--w: 300px"><div class="screen">
-          <img class="on" data-i="0" src="assets/v5/notes_phone.jpg" alt="">
+          <img class="on" data-i="0" src="assets/v6/notes_phone.jpg" alt="">
           <img data-i="1" src="assets/v5/player_phone.jpg" alt="">
           <img data-i="2" src="assets/v4/chat_phone.jpg" alt="">
           <img data-i="3" src="assets/v4/study_phone.jpg" alt="">
@@ -178,7 +174,7 @@
         <div>
           <div class="step" data-i="0"><div class="n">📋</div><h3 class="t">Notes, all in one place</h3>
             <p>Your highlights, bookmarks and AI explanations on <b>one page</b>, with your book's cover. <b>Make study notes</b> from what you highlighted, <b>Listen to your highlights</b>, and send it all anywhere as clean text.</p>
-            <div class="stage inline"><div class="phone"><div class="screen"><img src="assets/v5/notes_phone.jpg" alt="The Notes page for Alice in Wonderland: Make study notes, Listen to highlights, and every highlight and bookmark by page" loading="lazy"><div class="island"></div></div></div></div></div>
+            <div class="stage inline"><div class="phone"><div class="screen"><img src="assets/v6/notes_phone.jpg" alt="The Notes page for Alice in Wonderland: Make study notes, Listen to highlights, and every highlight and bookmark by page" loading="lazy"><div class="island"></div></div></div></div></div>
           <div class="step" data-i="1"><div class="n">▶️</div><h3 class="t">A new player</h3>
             <p>One slim row with a big <b>Play</b> in the middle and an easy progress bar with a blue dot to drag. It fades away while you read; tap the page to bring it back. On iPad, Mac and the web it becomes <b>one bar</b> while you listen.</p>
             <div class="stage inline"><div class="phone"><div class="screen"><img src="assets/v5/player_phone.jpg" alt="Flippy reading a page aloud, the line being read lit up, with the slim player at the bottom" loading="lazy"><div class="island"></div></div></div></div></div>
